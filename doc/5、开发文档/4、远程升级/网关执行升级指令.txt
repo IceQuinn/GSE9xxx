@@ -1,0 +1,3 @@
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/Release/lib
+cd /Release
+./GSE9200Updater -d /dev/ttyS2 -f /Release/GSE9200_App_12.bin -a 1

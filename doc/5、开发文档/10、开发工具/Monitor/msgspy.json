@@ -1,0 +1,541 @@
+[
+    {
+        "nodename": "模型管理",
+        "nodetype": "category",
+        "body": [
+            {
+                "nodename": "设置模型",
+                "nodetype": "topic",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/request/database/setmodel",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/set/response/+/setmodel",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodename": "删除模型",
+                "nodetype": "topic",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/request/database/delmodel",
+                        "role": "request"
+                    },{
+                        "topic": "database/set/response/+/delmodel",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodename": "召唤模型列表",
+                "nodetype": "topic",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/get/request/database/getmodel",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/get/response/+/getmodel",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodename": "模型变化报告推送",
+                "nodetype": "topic",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "database/notify/request/*/modelchange",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "+/notify/response/database/modelchange",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodename": "模型文件导入",
+                "nodetype": "topic",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/request/database/modelfileload",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/set/response/+/modelfileload",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodename": "模型文件导出",
+                "nodetype": "topic",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/request/database/modelfileExport",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/set/response/+/modelfileExport",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodename": "查询模型内容",
+                "nodetype": "topic",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/get/request/database/modelcontent",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/get/response/+/modelcontent",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodename": "模型合法校验",
+                "nodetype": "topic",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/get/request/database/modelcheckvalid",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/get/response/+/modelcheckvalid",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodename": "模型覆盖接口",
+                "nodetype": "topic",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/request/database/modelfilecover",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/set/response/+/modelfilecover",
+                        "role": "response"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "nodename": "设备管理",
+        "nodetype": "category",
+        "body": [
+            {
+                "nodetype": "topic",
+                "nodename": "注册设备",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/request/database/register",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/set/response/+/register",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "已注册设备查询",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/get/request/database/register",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/get/response/+/register",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "取消设备注册",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/action/request/database/unregister",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/action/response/+/unregister",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "设备唯一ID查询",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/get/request/database/guid",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/get/response/+/guid",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "子设备添加推送",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "database/notify/request/*/devadd",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "+/notify/response/database/devadd",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "子设备在线状态推送",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/notify/request/+/devupdate",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "+/notify/response/+/devupdate",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "子设备信息查询",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/get/request/database/modeldevread",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/get/response/+/modeldevread",
+                        "role": "response"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "nodename": "实时/历史数据",
+        "nodetype": "category",
+        "body": [
+            {
+                "nodetype": "topic",
+                "nodename": "实时数据录入",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/notify/event/database/+/+",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/notify/response/+/+/+",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "数据查询",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/get/request/database/data",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/get/response/+/data",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "数据订阅规则下发",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/request/database/datasubs",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/set/response/+/datasubs",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "数据订阅规则查询",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/get/request/database/getdatasubs",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/get/response/+/getdatasubs",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "历史数据查询",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/get/request/database/gethisdata",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/get/response/+/gethisdata",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "app录入日志",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/request/database/applog",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/set/response/+/applog",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "数据主动上报",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "database/notify/spont/+/subdatas",
+                        "role": "request"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "数据突变上送",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "sample_analyse/notify/spont/+/changedatas",
+                        "role": "request"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "nodename": "事件记录",
+        "nodetype": "category",
+        "body": [
+            {
+                "nodetype": "topic",
+                "nodename": "事件记录录入",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/request/database/records",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/set/response/+/records",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "事件记录删除",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/request/database/deleterecords",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/set/response/+/deleterecords",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "事件记录查询",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/get/request/database/gethisevent",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/get/response/+/gethisevent",
+                        "role": "response"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "nodename": "文件管理",
+        "nodetype": "category",
+        "body": [
+            {
+                "nodetype": "topic",
+                "nodename": "查询拓扑文件列表",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/get/request/database/gettopofile",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/get/response/+/gettopofile",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "插入文件列表",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/request/database/insertfile",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/set/response/+/insertfile",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "查询文件列表",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/get/request/database/selectfile",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "database/get/response/+/selectfile",
+                        "role": "response"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "nodename": "操作控制",
+        "nodetype": "category",
+        "body": [
+            {
+                "nodetype": "topic",
+                "nodename": "控制命令",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/request/*/ctrlcmd",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "+/set/response/+/ctrlcmd",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "操作控制命令",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/action/request/*/remoteCtrl",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "+/action/response/+/remoteCtrl",
+                        "role": "response"
+                    }
+                ]
+            },
+            {
+                "nodetype": "topic",
+                "nodename": "时间同步",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/set/notify/*/synctime",
+                        "role": "request"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+		"nodename": "规约监测",
+        "nodetype": "category",
+        "body": [
+			 {
+                "nodetype": "topic",
+                "nodename": "串口数据收发",
+                "enable": true,
+                "body": [
+                    {
+                        "topic": "+/transparant/notification/uartManager/data",
+                        "role": "request"
+                    },
+                    {
+                        "topic": "uartManager/transparant/notification/+/data",
+                        "role": "response"
+                    }
+                ]
+            }
+		]
+	}
+]
